@@ -24,10 +24,14 @@
 <meta property="og:locale:alternate" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://hardestkindness.org/#website", "url": "https://hardestkindness.org/", "name": "The Hardest Kindness", "alternateName": "Самая трудная доброта", "inLanguage": ["en", "ru"]}, {"@type": "WebPage", "@id": "https://hardestkindness.org/ru/#page", "url": "https://hardestkindness.org/ru/", "name": "Как попрощаться с собакой: помощь до и после эвтаназии · Самая трудная доброта", "description": "Бережная поддержка для хозяев собак: как понять, пора ли, дневник качества жизни, подготовка к дню эвтаназии и 30 дней рядом в горе и чувстве вины после прощания.", "inLanguage": "ru", "isPartOf": {"@id": "https://hardestkindness.org/#website"}, "image": "https://hardestkindness.org/images/share.jpg", "author": {"@type": "Person", "name": "Ксения"}, "about": [{"@type": "Thing", "name": "Эвтаназия собаки"}, {"@type": "Thing", "name": "Горе после потери питомца"}]}]}</script>
+<meta name="author" content="Ксения">
+<meta property="og:image:type" content="image/jpeg">
+<meta name="twitter:title" content="Как попрощаться с собакой: помощь до и после эвтаназии">
 <meta name="theme-color" content="#1d2130">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="image" type="image/webp" imagesrcset="../images/paws-800.webp 800w, ../images/paws-1100.webp 1100w, ../images/paws-1400.webp 1400w" imagesizes="(max-width: 1200px) 100vw, 1112px" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap">
@@ -733,7 +737,7 @@
 <div class="calm" id="calm" role="dialog" aria-modal="true" aria-labelledby="calmTitle" hidden>
   <button type="button" class="resume-x calm-x" id="calmClose" aria-label="Закрыть">&times;</button>
   <div class="calm-inner">
-    <h2 class="calm-title" id="calmTitle">Только эта минута.</h2>
+    <p class="calm-title" id="calmTitle">Только эта минута.</p>
     <div class="calm-orb" id="calmOrb" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#starShape" fill="#b4c0dd" stroke="#b4c0dd" stroke-width="2.2" stroke-linejoin="round"/></svg></div>
     <p class="calm-word" id="calmWord" aria-live="polite"></p>
     <p class="calm-line" id="calmLine"></p>
@@ -783,7 +787,7 @@
       <div class="hero-head">
         <h1>Помощь с самым трудным решением — и с тем, что будет после.</h1>
         <div class="hero-side">
-          <p class="hero-lead">Бережная поддержка для хозяев собак: до, в сам этот день и после. <a href="#story">Это написала та, кто сама через это прошла.</a></p>
+          <p class="hero-lead">Бережная поддержка для хозяев собак: до эвтаназии, в сам этот день и после. <a href="#story">Это написала та, кто сама через это прошла.</a></p>
           <p class="moment" id="nightNote" hidden><svg class="moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M20 14.6A8.4 8.4 0 1 1 9.4 4a6.9 6.9 0 0 0 10.6 10.6z" fill="#b4c0dd"/></svg><span>Не спится? Ночью тяжелее всего. Вы не одни не спите сейчас.</span></p>
           <p class="choose-label" id="chooseLabel">Где вы сейчас?</p>
           <nav class="choices" aria-labelledby="chooseLabel">
@@ -795,7 +799,7 @@
       </div>
       <figure class="photo">
         <div class="photo-frame">
-          <img src="../images/paws.jpg" fetchpriority="high" width="1400" height="1073" alt="Мягкие подушечки собачьих лап на деревянном полу, рядом крошечная блестящая голубая звёздочка">
+          <picture><source type="image/webp" srcset="../images/paws-800.webp 800w, ../images/paws-1100.webp 1100w, ../images/paws-1400.webp 1400w" sizes="(max-width: 1200px) 100vw, 1112px"><img src="../images/paws-800.jpg" srcset="../images/paws-800.jpg 800w, ../images/paws.jpg 1400w" sizes="(max-width: 1200px) 100vw, 1112px" fetchpriority="high" width="1400" height="1073" alt="Мягкие подушечки собачьих лап на деревянном полу, рядом крошечная блестящая голубая звёздочка"></picture>
           <span class="leader" aria-hidden="true"></span>
         </div>
         <figcaption>
@@ -1024,7 +1028,7 @@
         <p class="small muted"><a href="#story">Из истории, с которой началось это руководство</a></p>
       </div>
 
-      <details class="fold"><summary><h3>Что происходит во время процедуры</h3></summary><div class="fold-body">
+      <details class="fold"><summary><h3>Что происходит во время эвтаназии</h3></summary><div class="fold-body">
       <ol>
         <li><strong>Седация.</strong> Обычно врач сначала делает успокоительный укол. За несколько минут собака глубоко расслабляется и засыпает. В это время хорошо держать её на руках и говорить с ней.</li>
         <li><strong>Последний укол.</strong> Врач вводит большую дозу анестетика, обычно в вену. Собака теряет сознание за несколько секунд, потом останавливается сердце — как правило, в течение минуты или двух. Она этого не осознаёт.</li>
