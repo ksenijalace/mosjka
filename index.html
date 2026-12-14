@@ -1681,7 +1681,7 @@ Ksenija, who loved Mosjka</p>
         <li>Wrobel &amp; Dye (2003), 174 adults after a pet's death, <em>Omega</em>.</li>
       </ul>
       </div></details>
-      <p id="privacy">No accounts, ads or cookies. Visits are counted anonymously. What you write stays on your device; with a PIN it is also saved online under a scrambled key, never linked to your name. A star shows only the name and dates you enter. Fonts load from Google.</p>
+      <p id="privacy">No accounts, ads or cookies. Visits, and which parts of the site are used, are counted anonymously. What you write stays on your device; with a PIN it is also saved online under a scrambled key, never linked to your name. A star shows only the name and dates you enter. Fonts load from Google.</p>
     </div>
   </div>
 </section>
@@ -4803,15 +4803,71 @@ Ksenija, who loved Mosjka</p>
   })();
 })();
 </script>
-<!-- Anonymous visit count (GoatCounter: no cookies, no personal data). Only on the real site, not on copies or test runs. -->
+<!-- Anonymous visit count, and which parts of the site are used (GoatCounter: no cookies, no personal data,
+     nothing anyone writes). Only on the real site, not on copies or test runs. -->
 <script>
-  if (/^(www\.)?hardestkindness\.org$/.test(location.hostname)) {
+  (function () {
+    if (!/^(www\.)?hardestkindness\.org$/.test(location.hostname)) return;
+    var lang = document.documentElement.lang === "ru" ? "ru " : "", queue = [], sent = {};
+    function send(name) {
+      if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: lang + name, title: lang + name, event: true });
+      else queue.push(name);
+    }
+    // Each thing counts once per visit to the page: enough to see what people use, and where they stop.
+    function once(name) { if (sent[name]) return; sent[name] = 1; send(name); }
     var gc = document.createElement("script");
     gc.async = true;
     gc.src = "https://gc.zgo.at/count.js";
     gc.dataset.goatcounter = "https://hardestkindness.goatcounter.com/count";
+    gc.onload = function () { queue.splice(0).forEach(send); };
     document.body.appendChild(gc);
-  }
+
+    // Which parts people reach: a section counts once it has been on screen for a couple of seconds.
+    if ("IntersectionObserver" in window) {
+      var timers = {};
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          var id = en.target.id || en.target.getAttribute("aria-label") || "top";
+          if (en.isIntersecting) timers[id] = setTimeout(function () { once("seen: " + id); }, 2000);
+          else clearTimeout(timers[id]);
+        });
+      }, { threshold: 0.3 });
+      document.querySelectorAll("main > section").forEach(function (s) { io.observe(s); });
+    }
+
+    // What people choose, open and press. Only the name of the thing, never what is typed.
+    function where(el) { var s = el.closest("section"); return s ? (s.id || "top") : "top"; }
+    document.addEventListener("click", function (e) {
+      var t = e.target.closest && e.target.closest("a, button, summary, [role=button], label.check");
+      if (!t) return;
+      var href = t.getAttribute("href") || "", label = null;
+      if (t.dataset.setStage) label = "choose: " + t.dataset.setStage + " (" + where(t) + ")";
+      else if (t.classList.contains("lang-link")) label = "language: " + t.getAttribute("hreflang");
+      else if (t.tagName === "A" && /^https?:/.test(href) && t.host !== location.host) label = "out: " + t.host;
+      else if (t.tagName === "A" && href.charAt(0) === "#") label = "link: " + href + " (" + where(t) + ")";
+      else if (t.tagName === "SUMMARY") { if (!t.parentElement.open) label = "open: " + where(t) + " / " + t.textContent.replace(/\s+/g, " ").trim().slice(0, 60); }
+      else if (t.matches("label.check")) label = "checklist: tick";
+      else if (t.classList.contains("j-step")) label = "path: step";
+      else if (t.classList.contains("sf-star")) label = "stars: open a star";
+      else if (t.classList.contains("rm-chip")) label = "tell: tap a word";
+      else if (t.classList.contains("ks-theme")) label = "keepsake: " + t.dataset.theme;
+      else if (t.closest("#jMoods")) label = "path: mood";
+      else if (t.closest("#meMoods")) label = "diary: how you are";
+      else if (t.dataset.kind) label = "diary: kind of day";
+      else if (t.dataset.size) label = "dog: size";
+      else if (t.id) label = "press: " + t.id;
+      else if (t.classList.length) label = "press: " + t.classList[t.classList.length - 1] + " (" + where(t) + ")";
+      if (label) once(label);
+    }, true);
+    document.addEventListener("change", function (e) {
+      var t = e.target;
+      if (t.type === "range") once("diary: slider");
+      else if (t.classList && t.classList.contains("s-breed")) once("dog: breed");
+      else if (t.type === "file") once("file: " + (t.id || "chosen"));
+    }, true);
+    // If something breaks for someone, it shows up here too.
+    window.addEventListener("error", function (e) { once("error: " + String(e.message || "").slice(0, 80)); });
+  })();
 </script>
 </body>
 </html>
