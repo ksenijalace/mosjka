@@ -641,6 +641,10 @@
   .card-fold > summary::after { content: "+"; color: var(--accent); font-size: 22px; line-height: 1; }
   .card-fold[open] > summary::after { content: "\2212"; }
   .card-fold[open] > summary { margin-bottom: 12px; }
+  .guides-list { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .guides-list a { display: block; padding: 14px 18px; border: 1px solid var(--line-strong); border-radius: 12px; text-decoration: none; color: var(--text); background: rgba(180,192,221,.04); }
+  .guides-list a:hover { border-color: var(--accent); }
+  .guide-link { font-size: 15px; }
   /* The first screen: three simple choices */
   .choose-label { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 -8px; }
   .choices { display: flex; flex-direction: column; gap: 10px; max-width: 380px; }
@@ -837,6 +841,7 @@
       <p>Many vets share a phrase that helps people: <em>"Better a week too early than a day too late."</em> It does not mean there is a perfect day. It means that when the choice is between some good time lost and some suffering endured, most vets would rather lose the good time.</p>
       <p class="small">Your entries are saved on this device, and online under your dog's nickname, date of birth and PIN, so you can open them anywhere. Photos never leave this device.</p>
       </details>
+      <p class="guide-link"><a href="/when-is-it-time/">Read the short guide: How to know when it's time to put your dog down &#8594;</a></p>
     </div>
     <div class="main stack">
       <div class="card stack no-print dog-setup" id="setup-tracker" data-setup="tracker" style="gap: 16px">
@@ -1010,6 +1015,7 @@
     <div class="side">
       <h2 id="prepareTitle">Preparing for the day</h2>
       <p>Knowing what to expect makes the moment less frightening, and protects you from being shocked by things that are normal.</p>
+      <p class="guide-link"><a href="/what-happens-during-euthanasia/">Read the short guide: What happens during dog euthanasia &#8594;</a></p>
     </div>
     <div class="main prose">
       <div class="card wish">
@@ -1245,6 +1251,7 @@
       <h2>The thoughts that won't stop</h2>
       <p>Choosing euthanasia brings a particular kind of grief. As well as losing them, many people feel that they caused the loss. Open the thought that sounds like you.</p>
       <div class="breathe-slot" style="margin-top: 20px"></div>
+      <p class="guide-link"><a href="/guilt-after-euthanasia/">Read the short guide: Guilt after putting a dog to sleep &#8594;</a></p>
     </div>
     <div class="main">
       <div class="thoughts">
@@ -1349,6 +1356,7 @@
       <h2>30 days after</h2>
       <p>A gentle companion for the first month, one day at a time.</p>
       <p class="small">No streaks. Skip a day, and simply carry on.</p>
+      <p class="guide-link"><a href="/first-month-after-losing-a-dog/">Read the short guide: The first month after losing a dog &#8594;</a></p>
     </div>
     <div class="main card stack" id="journeyCard" style="gap: 20px">
       <div id="jStart" class="stack" style="gap: 14px">
@@ -1487,6 +1495,7 @@ Ksenija, who loved Mosjka</p>
         <button type="button" class="btn" id="copyFamily">Copy a link to this part</button>
       </div>
       <span class="status" id="copyMsg" aria-live="polite"></span>
+      <p class="guide-link"><a href="/helping-a-friend-whose-dog-died/">Read the short guide: How to help a friend whose dog died &#8594;</a></p>
     </div>
     <div class="main prose">
       <ul>
@@ -1648,6 +1657,20 @@ Ksenija, who loved Mosjka</p>
         <div class="row"><button type="submit" class="btn primary" id="cSend">Send</button><span class="status" id="cStatus" aria-live="polite"></span></div>
       </form>
     </div>
+  </div>
+</section>
+
+<section id="guides" aria-labelledby="guidesTitle">
+  <div class="wrap">
+    <h2 id="guidesTitle">Short guides</h2>
+    <p class="muted" style="margin-top: 10px">Each question on a page of its own, to read quietly or send to someone.</p>
+    <ul class="guides-list">
+      <li><a href="/when-is-it-time/">How to know when it's time to put your dog down</a></li>
+      <li><a href="/what-happens-during-euthanasia/">What happens during dog euthanasia</a></li>
+      <li><a href="/guilt-after-euthanasia/">Guilt after putting a dog to sleep</a></li>
+      <li><a href="/first-month-after-losing-a-dog/">The first month after losing a dog</a></li>
+      <li><a href="/helping-a-friend-whose-dog-died/">How to help a friend whose dog died</a></li>
+    </ul>
   </div>
 </section>
 

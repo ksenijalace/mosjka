@@ -641,6 +641,10 @@
   .card-fold > summary::after { content: "+"; color: var(--accent); font-size: 22px; line-height: 1; }
   .card-fold[open] > summary::after { content: "\2212"; }
   .card-fold[open] > summary { margin-bottom: 12px; }
+  .guides-list { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .guides-list a { display: block; padding: 14px 18px; border: 1px solid var(--line-strong); border-radius: 12px; text-decoration: none; color: var(--text); background: rgba(180,192,221,.04); }
+  .guides-list a:hover { border-color: var(--accent); }
+  .guide-link { font-size: 15px; }
   /* The first screen: three simple choices */
   .choose-label { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 -8px; }
   .choices { display: flex; flex-direction: column; gap: 10px; max-width: 380px; }
@@ -837,6 +841,7 @@
       <p>Многие ветеринары повторяют фразу, которая помогает людям: <em>«Лучше на неделю раньше, чем на день позже».</em> Это не значит, что существует идеальный день. Это значит, что если выбирать между тем, чтобы потерять немного хорошего времени, и тем, чтобы собака лишний раз страдала, большинство ветеринаров выберут первое.</p>
       <p class="small">Ваши записи хранятся на этом устройстве, а также онлайн — под кличкой собаки, датой рождения и PIN-кодом, так что открыть их можно где угодно. Фотографии никогда не покидают это устройство.</p>
       </details>
+      <p class="guide-link"><a href="/ru/when-is-it-time/">Короткая статья: Как понять, что пора отпустить собаку &#8594;</a></p>
     </div>
     <div class="main stack">
       <div class="card stack no-print dog-setup" id="setup-tracker" data-setup="tracker" style="gap: 16px">
@@ -1010,6 +1015,7 @@
     <div class="side">
       <h2 id="prepareTitle">Как подготовиться к этому дню</h2>
       <p>Когда знаешь, чего ждать, этот момент пугает меньше. И то, что нормально, не застанет вас врасплох.</p>
+      <p class="guide-link"><a href="/ru/what-happens-during-euthanasia/">Короткая статья: Как проходит эвтаназия собаки &#8594;</a></p>
     </div>
     <div class="main prose">
       <div class="card wish">
@@ -1245,6 +1251,7 @@
       <h2>Мысли, которые не отпускают</h2>
       <p>Когда выбираешь эвтаназию, горе бывает особенным. Многие не только теряют собаку, но и чувствуют, что сами стали причиной этой потери. Откройте ту мысль, которая похожа на вашу.</p>
       <div class="breathe-slot" style="margin-top: 20px"></div>
+      <p class="guide-link"><a href="/ru/guilt-after-euthanasia/">Короткая статья: Чувство вины после эвтаназии собаки &#8594;</a></p>
     </div>
     <div class="main">
       <div class="thoughts">
@@ -1349,6 +1356,7 @@
       <h2>30 дней после</h2>
       <p>Бережный спутник на первый месяц — по одному дню.</p>
       <p class="small">Без серий и счётчиков. Пропустили день — просто продолжайте.</p>
+      <p class="guide-link"><a href="/ru/first-month-after-losing-a-dog/">Короткая статья: Первый месяц после смерти собаки &#8594;</a></p>
     </div>
     <div class="main card stack" id="journeyCard" style="gap: 20px">
       <div id="jStart" class="stack" style="gap: 14px">
@@ -1487,6 +1495,7 @@
         <button type="button" class="btn" id="copyFamily">Скопировать ссылку на эту часть</button>
       </div>
       <span class="status" id="copyMsg" aria-live="polite"></span>
+      <p class="guide-link"><a href="/ru/helping-a-friend-whose-dog-died/">Короткая статья: Как поддержать друга, у которого умерла собака &#8594;</a></p>
     </div>
     <div class="main prose">
       <ul>
@@ -1648,6 +1657,20 @@
         <div class="row"><button type="submit" class="btn primary" id="cSend">Отправить</button><span class="status" id="cStatus" aria-live="polite"></span></div>
       </form>
     </div>
+  </div>
+</section>
+
+<section id="guides" aria-labelledby="guidesTitle">
+  <div class="wrap">
+    <h2 id="guidesTitle">Короткие статьи</h2>
+    <p class="muted" style="margin-top: 10px">Каждый вопрос — на отдельной странице, чтобы спокойно прочитать или отправить кому-то.</p>
+    <ul class="guides-list">
+      <li><a href="/ru/when-is-it-time/">Как понять, что пора отпустить собаку</a></li>
+      <li><a href="/ru/what-happens-during-euthanasia/">Как проходит эвтаназия собаки</a></li>
+      <li><a href="/ru/guilt-after-euthanasia/">Чувство вины после эвтаназии собаки</a></li>
+      <li><a href="/ru/first-month-after-losing-a-dog/">Первый месяц после смерти собаки</a></li>
+      <li><a href="/ru/helping-a-friend-whose-dog-died/">Как поддержать друга, у которого умерла собака</a></li>
+    </ul>
   </div>
 </section>
 

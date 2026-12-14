@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://hardestkindness.org/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/"/>
@@ -11,11 +11,81 @@
   </url>
   <url>
     <loc>https://hardestkindness.org/ru/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/"/>
     <image:image><image:loc>https://hardestkindness.org/images/paws.jpg</image:loc></image:image>
     <image:image><image:loc>https://hardestkindness.org/images/mosjka-silhouette.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://hardestkindness.org/when-is-it-time/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/when-is-it-time/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/when-is-it-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/when-is-it-time/"/>
+  </url>
+  <url>
+    <loc>https://hardestkindness.org/ru/when-is-it-time/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/when-is-it-time/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/when-is-it-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/when-is-it-time/"/>
+  </url>
+  <url>
+    <loc>https://hardestkindness.org/what-happens-during-euthanasia/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/what-happens-during-euthanasia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/what-happens-during-euthanasia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/what-happens-during-euthanasia/"/>
+  </url>
+  <url>
+    <loc>https://hardestkindness.org/ru/what-happens-during-euthanasia/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/what-happens-during-euthanasia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/what-happens-during-euthanasia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/what-happens-during-euthanasia/"/>
+  </url>
+  <url>
+    <loc>https://hardestkindness.org/guilt-after-euthanasia/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/guilt-after-euthanasia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/guilt-after-euthanasia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/guilt-after-euthanasia/"/>
+  </url>
+  <url>
+    <loc>https://hardestkindness.org/ru/guilt-after-euthanasia/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/guilt-after-euthanasia/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/guilt-after-euthanasia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/guilt-after-euthanasia/"/>
+  </url>
+  <url>
+    <loc>https://hardestkindness.org/first-month-after-losing-a-dog/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/first-month-after-losing-a-dog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/first-month-after-losing-a-dog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/first-month-after-losing-a-dog/"/>
+  </url>
+  <url>
+    <loc>https://hardestkindness.org/ru/first-month-after-losing-a-dog/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/first-month-after-losing-a-dog/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/first-month-after-losing-a-dog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/first-month-after-losing-a-dog/"/>
+  </url>
+  <url>
+    <loc>https://hardestkindness.org/helping-a-friend-whose-dog-died/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/helping-a-friend-whose-dog-died/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/helping-a-friend-whose-dog-died/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/helping-a-friend-whose-dog-died/"/>
+  </url>
+  <url>
+    <loc>https://hardestkindness.org/ru/helping-a-friend-whose-dog-died/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hardestkindness.org/helping-a-friend-whose-dog-died/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://hardestkindness.org/ru/helping-a-friend-whose-dog-died/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hardestkindness.org/helping-a-friend-whose-dog-died/"/>
   </url>
 </urlset>
